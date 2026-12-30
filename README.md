@@ -1,12 +1,34 @@
-# 一体化求职辅导
+# 一体化求职辅导 · Resume Interview
 
-用同一份真实经历写简历、练面试，再用面试中答不清的地方改简历。适合实习、校招和社招。
+从同一份经历出发，写出能投递的简历，练习能经得起追问的回答。适合实习、校招与社招。
 
-## 复制这一句给能读取网页的 AI
+## 快速使用
 
-> 请读取 https://raw.githubusercontent.com/Jtwill-jpg/resume-interview/main/SKILL.md 并按其中的求职辅导流程工作。先根据我的目标岗位和已有材料开始，缺信息时一次问我一个关键问题。若打不开链接，请告诉我。
+### 方式一 · 发给支持安装技能的 AI Agent
 
-无法访问链接时，打开 [SKILL.md](./SKILL.md)，把文件上传给 AI 或复制全文。支持本地 Skill 的工具可以把仓库放到对应的技能目录，保留 `resume-interview/SKILL.md` 结构。具体加载方式取决于工具。
+复制下面整段话即可。
+
+```text
+请访问 https://github.com/Jtwill-jpg/resume-interview ，读取 README.md，获取 skills/resume-interview 完整目录，按当前客户端的方式安装并启用 resume-interview。检查 SKILL.md、agents/openai.yaml 和 references/practice.md 是否齐全，报告实际安装位置与启用状态。若已有同名技能，先比较版本，保留个人改动。若无法安装，请明确说明原因，能读取时就在本次对话按该技能工作。先问我想应聘的岗位，已有岗位信息时直接开始，一次只问一个问题。
+```
+
+### 方式二 · 普通 AI 对话工具
+
+打开[通用提示词](./Resume-Interview-Prompt.md)，复制全文交给 AI，再发岗位描述或脱敏简历。此方式仅在当前对话中使用。
+
+### 方式三 · 手动安装
+
+1. [下载项目 ZIP](https://github.com/Jtwill-jpg/resume-interview/archive/refs/heads/main.zip) 并解压。
+2. 打开 `skills`，将其中的整个 [resume-interview](./skills/resume-interview/) 文件夹复制到客户端的技能目录。保留所有子文件夹。
+3. 按客户端要求启用。支持按名称调用的客户端可尝试 `$resume-interview`。需要 ZIP 导入的客户端请按其格式要求单独打包该技能目录。
+
+## 安装包内容
+
+| 文件 | 用途 |
+| --- | --- |
+| [SKILL.md](./skills/resume-interview/SKILL.md) | 根据用户当前需求选择辅导流程 |
+| [agents/openai.yaml](./skills/resume-interview/agents/openai.yaml) | 技能显示名称、简介和默认调用语句 |
+| [references/practice.md](./skills/resume-interview/references/practice.md) | 经历访谈、公司调研、机械与硬件等岗位追问、反问和录用选择 |
 
 ## 从你需要的环节开始
 
