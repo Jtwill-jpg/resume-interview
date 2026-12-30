@@ -1,0 +1,4 @@
+interface:
+  display_name: "简历与面试教练"
+  short_description: "把真实经历写成岗位定制简历，再根据投递版本逐题练习面试"
+  default_prompt: "请用 $resume-interview 根据岗位要求优化我的简历，再用改好的简历逐题模拟面试。"
